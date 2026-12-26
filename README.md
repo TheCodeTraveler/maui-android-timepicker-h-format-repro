@@ -9,6 +9,8 @@ var timePicker = new TimePicker { Time = new TimeSpan(19, 5, 0), Format = "H:mm"
 
 `H` is .NET's 24-hour hour without a leading zero, and `H:mm` is the short time pattern of cultures such as es-ES and ja-JP.
 
+Reported as https://github.com/dotnet/maui/issues/42477.
+
 ## Run it
 
 With the .NET SDK 11.0.100 or a later 11.0.1xx, and an Android emulator or device:
